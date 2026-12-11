@@ -17,13 +17,5 @@ Welcome to **Jaeger Lab** — an open workspace for experiments, technical proto
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
----
 
-### 📊 Lab Activity
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jaeger-lab&show_icons=true&theme=transparent&hide_border=true)
 
----
-
-### 📫 Connect
-- **Website / Portfolio:** [your-link.com](#)
-- **Email:** your.email@example.com
